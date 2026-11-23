@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Razorpay Test</title>
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  </head>
+  <body>
+    <h2>Novacart Razorpay Test</h2>
+    <button id="payBtn">Pay Now</button>
+
+    <script>
+      const order = {
+        id: "order_U3loRIJhDwUXVh",
+        amount: 4700,
+        currency: "INR",
+      };
+
+      document.getElementById("payBtn").onclick = function () {
+        const options = {
+          key: "rzp_test_U23rROwsr3UpV1",
+          amount: order.amount,
+          currency: order.currency,
+          name: "Novacart",
+          description: "Test Payment",
+          order_id: order.id,
+
+          handler: async function (response) {
+            console.log("Razorpay Response:", response);
+
+            const result = await fetch(
+              "http://localhost:5000/api/order/verify",
+              {
+                method: "POST",
+                headers: {
+                  "Content-Type": "application/json",
+                },
+                body: JSON.stringify(response),
+              },
+            );
+
+            const data = await result.json();
+            console.log("Backend Response:", data);
+
+            alert(data.message);
+          },
+        };
+
+        const razorpay = new Razorpay(options);
+
+        razorpay.open();
+      };
+    </script>
+  </body>
+</html>
