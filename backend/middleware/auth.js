@@ -1,7 +1,13 @@
 import jwt from "jsonwebtoken";
 
 const auth = (req, res, next) => {
-  const token = req.cookies.token;
+  const authHeader = req.headers.authorization;
+  const bearerToken = authHeader?.startsWith("Bearer ")
+    ? authHeader.slice(7)
+    : null;
+
+  const token = req.cookies?.token || bearerToken;
+
   if (!token) {
     return res.status(401).json({
       message: "access denied token not found",
