@@ -6,7 +6,7 @@ const razorpay = razorpayInstance();
 
 // 1. CREATE RAZORPAY ORDER
 
-const paymentController = async (req, res) => {
+const createOrder = async (req, res) => {
   const user_id = req.user.id;
   const { order_id } = req.body;
 
@@ -17,13 +17,14 @@ const paymentController = async (req, res) => {
        FROM orders
        WHERE id = $1
        AND user_id = $2
-       AND payment_status = 'PENDING'`,
+       AND payment_status = 'PENDING'
+       and payment_method= 'ONLINE' `,
       [order_id, user_id],
     );
 
     if (result.rows.length === 0) {
       return res.status(404).json({
-        message: "Order not found",
+        message: "Order not found or cod order",
       });
     }
 
@@ -89,13 +90,15 @@ const verifySignature = async (req, res) => {
       `SELECT id, total, payment_status
        FROM orders
        WHERE razorpay_order_id = $1
-       AND user_id = $2`,
+       AND user_id = $2
+       AND payment_method= 'ONLINE'
+       `,
       [razorpay_order_id, user_id],
     );
 
     if (result.rows.length === 0) {
       return res.status(404).json({
-        message: "Order not found",
+        message: "Order not found or cod order",
       });
     }
 
@@ -141,26 +144,125 @@ const verifySignature = async (req, res) => {
     // Start database transaction
     await client.query("BEGIN");
 
-    // Update novacart order
-    const updateResult = await client.query(
-      `UPDATE orders
-       SET payment_status = 'PAID',
-           order_status = 'CONFIRMED'
-       WHERE id = $1
-       AND user_id = $2
-       AND razorpay_order_id = $3
-       AND payment_status = 'PENDING'
-       RETURNING id`,
+    // Lock and recheck order status
+    const lockedOrder = await client.query(
+      `
+     SELECT id, payment_status
+     FROM orders
+     WHERE id = $1
+     AND user_id = $2
+     AND razorpay_order_id = $3
+     FOR UPDATE
+     `,
       [shopOrder.id, user_id, razorpay_order_id],
     );
 
-    if (updateResult.rowCount === 0) {
-      await client.query("ROLLBACK");
-
-      return res.status(409).json({
-        message: "Order status has changed. Please check payment status.",
-      });
+    if (
+      lockedOrder.rows.length === 0 ||
+      lockedOrder.rows[0].payment_status !== "PENDING"
+    ) {
+      throw new Error("Order is no longer pending");
     }
+
+    // Fetch ordered products
+    const orderItems = await client.query(
+      `
+      SELECT product_id, quantity
+      FROM order_items
+      WHERE order_id = $1
+      ORDER BY product_id
+     `,
+      [shopOrder.id],
+    );
+
+    // Lock cart and product rows
+    const ids = orderItems.rows.map((item) => item.product_id);
+
+    const lockedProducts = await client.query(
+      `
+  SELECT products.id, products.stock,
+         cart_items.quantity AS cart_quantity
+  FROM products
+  JOIN cart_items
+    ON cart_items.product_id = products.id
+  WHERE cart_items.user_id = $1
+    AND products.id = ANY($2::int[])
+  ORDER BY products.id
+  FOR UPDATE OF products, cart_items
+  `,
+      [user_id, ids],
+    );
+
+    if (lockedProducts.rows.length !== orderItems.rows.length) {
+      throw new Error("Some cart items are missing");
+    }
+
+    // Deduct stock and update cart
+    for (const item of orderItems.rows) {
+      const product = lockedProducts.rows.find((p) => p.id === item.product_id);
+
+      if (
+        !product ||
+        product.stock < item.quantity ||
+        product.cart_quantity < item.quantity
+      ) {
+        throw new Error("Insufficient stock or cart quantity changed");
+      }
+
+      // Deduct stock
+      const stockUpdate = await client.query(
+        `
+    UPDATE products
+    SET stock = stock - $1
+    WHERE id = $2 AND stock >= $1
+    RETURNING id
+    `,
+        [item.quantity, item.product_id],
+      );
+
+      if (stockUpdate.rows.length === 0) {
+        throw new Error("Stock update failed");
+      }
+
+      // Update cart quantity
+      const cartUpdate = await client.query(
+        `
+    UPDATE cart_items
+    SET quantity = quantity - $1
+    WHERE user_id = $2
+      AND product_id = $3
+      AND quantity >= $1
+    RETURNING product_id
+    `,
+        [item.quantity, user_id, item.product_id],
+      );
+
+      if (cartUpdate.rows.length === 0) {
+        throw new Error("Cart update failed");
+      }
+
+      // Remove cart item if quantity becomes zero
+      await client.query(
+        `
+      DELETE FROM cart_items
+      WHERE user_id = $1
+      AND product_id = $2
+      AND quantity = 0
+    `,
+        [user_id, item.product_id],
+      );
+    }
+
+    // Mark order as paid and confirmed
+    await client.query(
+      `
+     UPDATE orders
+     SET payment_status = 'PAID',
+     order_status = 'CONFIRMED'
+     WHERE id = $1
+  `,
+      [shopOrder.id],
+    );
 
     await client.query("COMMIT");
 
@@ -181,6 +283,6 @@ const verifySignature = async (req, res) => {
 };
 
 export default {
-  paymentController,
+  createOrder,
   verifySignature,
 };

@@ -83,3 +83,5 @@ Step-by-step: What happens when the customer clicks Pay?
 ![alt text](image.png)
 
 - Reference for The Correct Razorpay Payment Flow-- https://dev.to/vjygour/the-correct-razorpay-payment-flow-explained-simply-g98
+
+- Reference for entering card number in test mode-- https://razorpay.com/docs/payments/payments/test-card-details

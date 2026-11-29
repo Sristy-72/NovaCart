@@ -1,5 +1,4 @@
 // this is for placing the order
-//Currently, both COD and ONLINE follow the same process: the order is created, stock is reduced, and cart quantities are updated.
 
 import pool from "../config/db.js";
 
@@ -112,6 +111,7 @@ const placeOrder = async (req, res) => {
           message: `Selected quantity exceeds cart quantity for ${product.name}`,
         });
       }
+
       const itemSubtotal = Number(product.price) * item.quantity; // subtotal of each item
 
       checkoutItems.push({
@@ -144,6 +144,7 @@ const placeOrder = async (req, res) => {
        from addresses
        where 
        user_id = $1  and id = $2
+        for update
         `,
       [user_id, address_id],
     );
@@ -156,20 +157,22 @@ const placeOrder = async (req, res) => {
       });
     }
     const address = orderMetadata.rows[0];
+    const orderStatus = payment_method === "COD" ? "PLACED" : "PENDING";
 
     const order = await client.query(
       `
-      insert  into orders 
-      (user_id , total , payment_method , address_id , full_name, phone ,address_line1 ,
+       insert  into orders 
+       (user_id , total , payment_method ,order_status, address_id , full_name, phone ,address_line1 ,
        address_line2,city , state , pincode , subtotal , shipping_fee 
         )
-        values ($1, $2, $3, $4 , $5 , $6, $7, $8, $9, $10, $11, $12, $13) 
+        values ($1, $2, $3, $4 , $5 , $6, $7, $8, $9, $10, $11, $12, $13, $14) 
          RETURNING id, total, payment_status, order_status
       `,
       [
         user_id,
         total,
         payment_method,
+        orderStatus,
         address_id,
         address.full_name,
         address.phone,
@@ -189,8 +192,8 @@ const placeOrder = async (req, res) => {
       INSERT INTO order_items (
       order_id, product_id, product_name,
       quantity, unit_price, subtotal
-    )
-    VALUES ($1, $2, $3, $4, $5, $6)
+      )
+      VALUES ($1, $2, $3, $4, $5, $6)
     `,
         [
           orderId,
@@ -202,47 +205,61 @@ const placeOrder = async (req, res) => {
         ],
       );
     }
-    for (const item of checkoutItems) {
-      const stockUpdate = await client.query(
-        `
-        UPDATE products
-        SET stock = stock - $1
-        WHERE id = $2 AND stock >= $1
-        RETURNING id
-    `,
-        [item.quantity, item.product_id],
-      );
 
-      if (stockUpdate.rows.length === 0) {
-        throw new Error("Stock update failed");
-      }
-    }
+    if (payment_method === "COD") {
+      for (const item of checkoutItems) {
+        /* if payment method will be cod then simply update the cart_items and reduce the stock accrdingly and order status will be marked 
+       confirmed by admin in case of cod  */
 
-    for (const item of checkoutItems) {
-      const cartUpdate = await client.query(
-        `
-    UPDATE cart_items
-    SET quantity = quantity - $1
-    WHERE user_id = $2 AND product_id = $3
-    RETURNING quantity
-    `,
-        [item.quantity, user_id, item.product_id],
-      );
-
-      if (cartUpdate.rows.length === 0) {
-        throw new Error("Cart update failed");
-      }
-
-      if (Number(cartUpdate.rows[0].quantity) === 0) {
-        await client.query(
+        // Update cart quantity if some quantity remains
+        const updateQuantity = await client.query(
           `
-      DELETE FROM cart_items
-      WHERE user_id = $1 AND product_id = $2
-      `,
-          [user_id, item.product_id],
+          UPDATE cart_items
+          SET quantity = quantity - $1
+          WHERE user_id = $2
+          AND product_id = $3
+          AND quantity > $1
+          RETURNING product_id
+          `,
+          [item.quantity, user_id, item.product_id],
         );
+
+        // If no row was updated, the entire cart quantity was ordered
+        if (updateQuantity.rows.length === 0) {
+          const deleteResult = await client.query(
+            `
+            DELETE FROM cart_items
+            WHERE user_id = $1
+            AND product_id = $2
+            AND quantity = $3
+            RETURNING product_id
+            `,
+            [user_id, item.product_id, item.quantity],
+          );
+
+          if (deleteResult.rows.length === 0) {
+            throw new Error("Cart update failed");
+          }
+        }
+
+        // Deduct product stock
+        const stockUpdate = await client.query(
+          `
+            UPDATE products
+            SET stock = stock - $1
+            WHERE id = $2
+            AND stock >= $1
+            RETURNING id
+            `,
+          [item.quantity, item.product_id],
+        );
+
+        if (stockUpdate.rows.length === 0) {
+          throw new Error("Product stock update failed");
+        }
       }
     }
+
     await client.query("COMMIT");
     transactionStarted = false;
 
