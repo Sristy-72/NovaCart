@@ -5,12 +5,13 @@ import pool from "../config/db.js";
 const cancelOrder = async (req, res) => {
   const user_id = req.user.id;
   const { order_id } = req.params;
-  let client = pool.connect();
+  let client = await pool.connect();
   try {
     await client.query(" BEGIN");
     const orderExist = await client.query(
       `
-    select from orders 
+    select id, order_status, payment_method, payment_status
+    from orders 
     where id = $1 and user_id=$2
     for update 
     `,
@@ -25,7 +26,7 @@ const cancelOrder = async (req, res) => {
     }
     const order = orderExist.rows[0];
 
-    if (!["PLACED", "CONFIRMED"].includes(order.order_status)) {
+    if (!["PLACED", "CONFIRMED", "PENDING"].includes(order.order_status)) {
       await client.query("ROLLBACK");
 
       return res.status(400).json({
@@ -33,36 +34,38 @@ const cancelOrder = async (req, res) => {
       });
     }
 
-    // Fetch order items
-    const items = await client.query(
-      `SELECT product_id, quantity
-       FROM order_items
-       WHERE order_id = $1`,
-      [order_id],
-    );
-
     //  Restore stock
-    for (const item of items.rows) {
-      await client.query(
-        `UPDATE products
+    if (order.payment_status === "PAID" || order.payment_method === "COD") {
+      // stock to be restored only when payment was successfull in he case of online and when payment method was COD
+      // Fetch order items
+      const items = await client.query(
+        `SELECT product_id, quantity
+         FROM order_items
+         WHERE order_id = $1`,
+        [order_id],
+      );
+      for (const item of items.rows) {
+        await client.query(
+          `UPDATE products
          SET stock = stock + $1
          WHERE id = $2`,
-        [item.quantity, item.product_id],
-      );
+          [item.quantity, item.product_id],
+        );
+      }
     }
 
     // Update order status
     await client.query(
       `UPDATE orders
        SET order_status = 'CANCELLED'
-       WHERE id = $1`,
-      [order_id],
+       WHERE id = $1 and user_id= $2`,
+      [order_id, user_id],
     );
 
     await client.query("COMMIT");
 
     return res.status(200).json({
-      message: "Order cancelled and stock restored successfully",
+      message: "Order cancelled successfully",
     });
   } catch (error) {
     await client.query("ROLLBACK");
