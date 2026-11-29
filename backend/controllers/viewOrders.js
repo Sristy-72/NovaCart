@@ -11,7 +11,7 @@ const viewOrder = async (req, res) => {
         `,
       [user_id],
     );
-    if (result.rows.length === 0) {
+    if (orders.rows.length === 0) {
       return res.status(404).json({
         message: "no order found for particular user",
       });
