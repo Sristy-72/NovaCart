@@ -36,7 +36,7 @@ const cancelOrder = async (req, res) => {
 
     //  Restore stock
     if (order.payment_status === "PAID" || order.payment_method === "COD") {
-      // stock to be restored only when payment was successfull in he case of online and when payment method was COD
+      // stock to be restored only when payment was successfull in the case of online and when payment method was COD
       // Fetch order items
       const items = await client.query(
         `SELECT product_id, quantity
