@@ -34,3 +34,7 @@ npm i pg
 - password: process.env.DB_PASSWORD,
 - database: "ecommerce",
 - });
+
+### decision making and problem faced
+
+- method 1- using backend and multer for uploading image to backend and then uploading it to s3 , I used method in which i did not used backend for storing image i only send the image metadata to backend and did not used multer and from backend metadata using s3 client it generated the presigned url and image was put into the url without involving backend.
