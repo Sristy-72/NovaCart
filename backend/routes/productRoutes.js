@@ -16,7 +16,7 @@ Router.post("/addProduct", auth, adminMiddleware, addProduct);
 Router.delete("/:product_id", auth, adminMiddleware, deleteProduct);
 Router.patch("/:product_id", auth, adminMiddleware, editProductDetails);
 Router.get("/:product_id", auth, viewProductDetail); // view product detail along with reviews
-Router.get("/", auth, viewAllProducts);
+Router.get("/", viewAllProducts);
 // editProductDetails
 // updateProductStatus
 
