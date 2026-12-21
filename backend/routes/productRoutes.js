@@ -1,10 +1,11 @@
 import express from "express";
 
-import deleteProduct from "../controllers/deleteProduct.js";
 import auth from "../middleware/auth.js";
-import addProduct from "../controllers/addProduct.js";
 import adminMiddleware from "../middleware/admin.js";
-import editProductDetails from "../controllers/editProductDetails.js";
+import deleteProduct from "../controllers/productController/deleteProduct.js";
+import addProduct from "../controllers/productController/addProduct.js";
+import editProductDetails from "../controllers/productController/editProductDetails.js";
+import viewProductDetail from "../controllers/productController/viewProductDetail.js";
 
 const Router = express.Router();
 
@@ -13,6 +14,7 @@ const Router = express.Router();
 Router.post("/addProduct", auth, adminMiddleware, addProduct);
 Router.delete("/:product_id", auth, adminMiddleware, deleteProduct);
 Router.patch("/:product_id", auth, adminMiddleware, editProductDetails);
+Router.get("/:product_id", auth, viewProductDetail); // view product detail along with reviews
 
 // editProductDetails
 // updateProductStatus

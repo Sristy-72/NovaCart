@@ -1,4 +1,4 @@
-import pool from "../config/db.js";
+import pool from "../../config/db.js";
 
 const editProductDetails = async (req, res) => {
   const { product_id } = req.params;

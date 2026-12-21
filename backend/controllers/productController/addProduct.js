@@ -1,5 +1,5 @@
-import pool from "../config/db.js";
-import s3Client from "../config/s3.js";
+import pool from "../../config/db.js";
+import s3Client from "../../config/db.js";
 import { HeadObjectCommand } from "@aws-sdk/client-s3";
 
 const addProduct = async (req, res) => {
