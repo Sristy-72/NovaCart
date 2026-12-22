@@ -1,8 +1,11 @@
 export const metadata = {
   title: "Home",
 };
-const page = () => {
-  return <div></div>;
+
+const delay = () => new Promise((resolve) => setTimeout(resolve, 1000));
+const Homepage = async () => {
+  await delay();
+  return <div className="flex  flex-col">novacart</div>;
 };
 
-export default page;
+export default Homepage;
