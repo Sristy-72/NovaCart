@@ -1,0 +1,5283 @@
+[
+  {
+    "id": 1,
+    "sku": "NC-E001",
+    "name": "Wireless Over-Ear Headphones",
+    "category": "Electronics",
+    "description": "Black wireless over-ear headphones with oval ear cushions.",
+    "price": 2499,
+    "currency": "INR",
+    "stock": 95,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/1/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20920,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/1/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/1/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19695,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/1/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/1/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19893,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/1/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/1/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24744,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/1/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/1/1.jpg"
+  },
+  {
+    "id": 2,
+    "sku": "NC-E002",
+    "name": "Compact Wireless Earbuds",
+    "category": "Electronics",
+    "description": "White compact wireless earbuds with a rounded charging case.",
+    "price": 1699,
+    "currency": "INR",
+    "stock": 80,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/2/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 13765,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/2/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/2/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14309,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/2/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/2/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 10895,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/2/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/2/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14741,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/2/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/2/1.jpg"
+  },
+  {
+    "id": 3,
+    "sku": "NC-E003",
+    "name": "Portable Bluetooth Speaker",
+    "category": "Electronics",
+    "description": "Black cylindrical portable speaker with mesh exterior.",
+    "price": 1899,
+    "currency": "INR",
+    "stock": 74,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/3/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24927,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/3/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/3/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24622,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/3/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/3/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24518,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/3/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/3/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 32064,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/3/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/3/1.jpg"
+  },
+  {
+    "id": 4,
+    "sku": "NC-E004",
+    "name": "Silver Wireless Mouse",
+    "category": "Electronics",
+    "description": "Silver wireless computer mouse with a black scroll wheel.",
+    "price": 799,
+    "currency": "INR",
+    "stock": 95,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/4/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 16353,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/4/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/4/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18928,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/4/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/4/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14912,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/4/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/4/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24518,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/4/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/4/1.jpg"
+  },
+  {
+    "id": 5,
+    "sku": "NC-E005",
+    "name": "Graphite Smartphone",
+    "category": "Electronics",
+    "description": "Graphite smartphone with a multi-lens rear camera design.",
+    "price": 18999,
+    "currency": "INR",
+    "stock": 18,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/5/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14869,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/5/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/5/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14573,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/5/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/5/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 13283,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/5/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/5/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 27124,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/5/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/5/1.jpg",
+    "subcategory": "Mobiles"
+  },
+  {
+    "id": 6,
+    "sku": "NC-E006",
+    "name": "Midnight Blue Laptop",
+    "category": "Electronics",
+    "description": "Midnight blue slim laptop design with black keyboard.",
+    "price": 45999,
+    "currency": "INR",
+    "stock": 81,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/6/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22618,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/6/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/6/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22720,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/6/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/6/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 13992,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/6/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/6/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26761,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/6/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/6/1.jpg"
+  },
+  {
+    "id": 7,
+    "sku": "NC-E007",
+    "name": "Mirrorless Camera",
+    "category": "Electronics",
+    "description": "Black mirrorless digital camera with a compact zoom lens.",
+    "price": 34999,
+    "currency": "INR",
+    "stock": 103,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/7/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22279,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/7/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/7/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22669,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/7/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/7/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18349,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/7/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/7/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 30186,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/7/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/7/1.jpg"
+  },
+  {
+    "id": 8,
+    "sku": "NC-E008",
+    "name": "Green Strap Smartwatch",
+    "category": "Electronics",
+    "description": "Square smartwatch with a dark green strap.",
+    "price": 2999,
+    "currency": "INR",
+    "stock": 110,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/8/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 16770,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/8/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/8/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 21045,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/8/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/8/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 16271,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/8/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/8/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20277,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/8/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/8/1.jpg"
+  },
+  {
+    "id": 9,
+    "sku": "NC-E009",
+    "name": "Compact Wireless Keyboard",
+    "category": "Electronics",
+    "description": "White compact wireless keyboard with gray keys.",
+    "price": 1699,
+    "currency": "INR",
+    "stock": 23,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/9/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 23443,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/9/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/9/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 23234,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/9/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/9/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 10233,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/9/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/9/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20925,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/9/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/9/1.jpg"
+  },
+  {
+    "id": 10,
+    "sku": "NC-E010",
+    "name": "27-inch Desktop Monitor",
+    "category": "Electronics",
+    "description": "Gray desktop monitor with a rectangular stand.",
+    "price": 11999,
+    "currency": "INR",
+    "stock": 22,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/10/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18087,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/10/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/10/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20649,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/10/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/10/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14055,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/10/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/10/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 30157,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/10/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/10/1.jpg"
+  },
+  {
+    "id": 11,
+    "sku": "NC-E011",
+    "name": "Mesh Wi-Fi Router",
+    "category": "Electronics",
+    "description": "White rounded tower-style home router.",
+    "price": 4499,
+    "currency": "INR",
+    "stock": 25,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/11/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 12140,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/11/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/11/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 12601,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/11/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/11/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 13618,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/11/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/11/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 13048,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/11/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/11/1.jpg"
+  },
+  {
+    "id": 12,
+    "sku": "NC-E012",
+    "name": "Blue Portable Power Bank",
+    "category": "Electronics",
+    "description": "Blue USB-C portable power bank with a metallic finish.",
+    "price": 1299,
+    "currency": "INR",
+    "stock": 31,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/12/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19084,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/12/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/12/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 21684,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/12/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/12/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18270,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/12/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/12/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 23591,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/12/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/12/1.jpg"
+  },
+  {
+    "id": 13,
+    "sku": "NC-E013",
+    "name": "Wireless Game Controller",
+    "category": "Electronics",
+    "description": "Black game controller with dual analog sticks.",
+    "price": 2199,
+    "currency": "INR",
+    "stock": 80,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/13/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18378,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/13/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/13/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18620,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/13/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/13/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 16056,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/13/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/13/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26681,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/13/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/13/1.jpg"
+  },
+  {
+    "id": 14,
+    "sku": "NC-E014",
+    "name": "USB Condenser Microphone",
+    "category": "Electronics",
+    "description": "Black desktop microphone with a tripod stand.",
+    "price": 2699,
+    "currency": "INR",
+    "stock": 93,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/14/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19245,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/14/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/14/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19820,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/14/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/14/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19447,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/14/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/14/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 33882,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/14/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/14/1.jpg"
+  },
+  {
+    "id": 15,
+    "sku": "NC-E015",
+    "name": "Compact Action Camera",
+    "category": "Electronics",
+    "description": "Dark gray action camera with a rectangular lens housing.",
+    "price": 4999,
+    "currency": "INR",
+    "stock": 45,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/15/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 17280,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/15/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/15/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18642,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/15/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/15/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 13434,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/15/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/15/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 25827,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/15/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/15/1.jpg"
+  },
+  {
+    "id": 16,
+    "sku": "NC-E016",
+    "name": "Mini Video Projector",
+    "category": "Electronics",
+    "description": "Black compact projector with a large round lens.",
+    "price": 7499,
+    "currency": "INR",
+    "stock": 75,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/16/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19524,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/16/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/16/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19216,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/16/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/16/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 17304,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/16/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/16/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 29147,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/16/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/16/1.jpg"
+  },
+  {
+    "id": 17,
+    "sku": "NC-E017",
+    "name": "Adjustable LED Desk Lamp",
+    "category": "Electronics",
+    "description": "White adjustable desk lamp with a circular base.",
+    "price": 1199,
+    "currency": "INR",
+    "stock": 13,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/17/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 11833,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/17/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/17/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 12937,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/17/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/17/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 12398,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/17/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/17/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14143,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/17/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/17/1.jpg"
+  },
+  {
+    "id": 18,
+    "sku": "NC-E018",
+    "name": "Portable Solid State Drive",
+    "category": "Electronics",
+    "description": "Silver portable drive with a ribbed exterior.",
+    "price": 4299,
+    "currency": "INR",
+    "stock": 100,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/18/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19424,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/18/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/18/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20075,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/18/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/18/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20006,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/18/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/18/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 28532,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/18/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/18/1.jpg"
+  },
+  {
+    "id": 19,
+    "sku": "NC-E019",
+    "name": "Gaming Headset",
+    "category": "Electronics",
+    "description": "Red and black gaming headset with a boom microphone.",
+    "price": 1599,
+    "currency": "INR",
+    "stock": 53,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/19/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26223,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/19/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/19/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 31137,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/19/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/19/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26309,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/19/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/19/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 36974,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/19/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/19/1.jpg"
+  },
+  {
+    "id": 20,
+    "sku": "NC-E020",
+    "name": "Indoor Security Camera",
+    "category": "Electronics",
+    "description": "White indoor camera with a round black lens.",
+    "price": 2499,
+    "currency": "INR",
+    "stock": 15,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/20/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 16345,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/20/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/20/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 15798,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/20/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/20/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14736,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/20/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/20/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19999,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/20/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/20/1.jpg"
+  },
+  {
+    "id": 21,
+    "sku": "NC-E021",
+    "name": "Retro Portable Radio",
+    "category": "Electronics",
+    "description": "Sage green portable digital radio with a speaker grille.",
+    "price": 1399,
+    "currency": "INR",
+    "stock": 92,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/21/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 29597,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/21/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/21/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 25080,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/21/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/21/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 17320,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/21/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/21/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26178,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/21/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/21/1.jpg"
+  },
+  {
+    "id": 22,
+    "sku": "NC-E022",
+    "name": "Retro Instant Camera",
+    "category": "Electronics",
+    "description": "Cream instant camera with a brown lens ring.",
+    "price": 5999,
+    "currency": "INR",
+    "stock": 48,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/22/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20283,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/22/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/22/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20269,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/22/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/22/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 13681,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/22/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/22/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24449,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/22/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/22/1.jpg"
+  },
+  {
+    "id": 23,
+    "sku": "NC-E023",
+    "name": "Compact USB-C Hub",
+    "category": "Electronics",
+    "description": "Black slim USB-C hub with multiple side ports.",
+    "price": 1299,
+    "currency": "INR",
+    "stock": 75,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/23/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 15522,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/23/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/23/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 17906,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/23/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/23/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 16038,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/23/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/23/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19498,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/23/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/23/1.jpg"
+  },
+  {
+    "id": 24,
+    "sku": "NC-E024",
+    "name": "Foldable Charging Stand",
+    "category": "Electronics",
+    "description": "White foldable stand designed for smartphone charging.",
+    "price": 999,
+    "currency": "INR",
+    "stock": 15,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/24/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 11660,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/24/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/24/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14593,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/24/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/24/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 12963,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/24/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/24/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 15983,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/24/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/24/1.jpg"
+  },
+  {
+    "id": 25,
+    "sku": "NC-E025",
+    "name": "Blue Compact Tablet",
+    "category": "Electronics",
+    "description": "Compact tablet with dark blue rear casing.",
+    "price": 14999,
+    "currency": "INR",
+    "stock": 19,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/25/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20846,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/25/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/25/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 23057,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/25/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/25/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14266,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/25/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/25/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26517,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/25/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/25/1.jpg"
+  },
+  {
+    "id": 26,
+    "sku": "NC-E026",
+    "name": "Clip-On Ring Light",
+    "category": "Electronics",
+    "description": "Black rechargeable clip-on ring light.",
+    "price": 749,
+    "currency": "INR",
+    "stock": 118,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/26/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19071,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/26/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/26/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19780,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/26/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/26/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 16266,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/26/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/26/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20987,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/26/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/26/1.jpg"
+  },
+  {
+    "id": 27,
+    "sku": "NC-E027",
+    "name": "Compact Folding Drone",
+    "category": "Electronics",
+    "description": "White mini drone with four folding arms.",
+    "price": 6999,
+    "currency": "INR",
+    "stock": 72,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/27/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19705,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/27/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/27/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19358,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/27/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/27/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18912,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/27/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/27/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 17377,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/27/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/27/1.jpg"
+  },
+  {
+    "id": 28,
+    "sku": "NC-E028",
+    "name": "Gunmetal Electric Shaver",
+    "category": "Electronics",
+    "description": "Gunmetal portable electric shaver with a compact body.",
+    "price": 1899,
+    "currency": "INR",
+    "stock": 76,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/28/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18374,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/28/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/28/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18617,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/28/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/28/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 16544,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/28/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/28/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 37316,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/28/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/28/1.jpg"
+  },
+  {
+    "id": 29,
+    "sku": "NC-E029",
+    "name": "Ergonomic Vertical Mouse",
+    "category": "Electronics",
+    "description": "Black vertical wireless mouse with ergonomic styling.",
+    "price": 1399,
+    "currency": "INR",
+    "stock": 120,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/29/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 15793,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/29/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/29/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19398,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/29/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/29/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 15699,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/29/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/29/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 28066,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/29/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/29/1.jpg"
+  },
+  {
+    "id": 30,
+    "sku": "NC-E030",
+    "name": "USB Desktop Webcam",
+    "category": "Electronics",
+    "description": "Silver desktop webcam with a wide-looking lens.",
+    "price": 1599,
+    "currency": "INR",
+    "stock": 75,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/30/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 21151,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/30/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/30/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20817,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/30/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/30/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 17793,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/30/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/30/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 30085,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/30/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/30/1.jpg"
+  },
+  {
+    "id": 31,
+    "sku": "NC-E031",
+    "name": "Teal Portable Speaker",
+    "category": "Electronics",
+    "description": "Teal fabric-covered portable speaker with a carry loop.",
+    "price": 1999,
+    "currency": "INR",
+    "stock": 78,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/31/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 36059,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/31/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/31/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 36603,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/31/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/31/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 36841,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/31/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/31/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 46421,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/31/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/31/1.jpg"
+  },
+  {
+    "id": 32,
+    "sku": "NC-E032",
+    "name": "Retro Handheld Console",
+    "category": "Electronics",
+    "description": "Gray handheld retro-style gaming console.",
+    "price": 2999,
+    "currency": "INR",
+    "stock": 14,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/32/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 17125,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/32/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/32/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20223,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/32/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/32/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 15573,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/32/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/32/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 29619,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/32/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/32/1.jpg"
+  },
+  {
+    "id": 33,
+    "sku": "NC-E033",
+    "name": "Graphics Drawing Tablet",
+    "category": "Electronics",
+    "description": "Black drawing tablet with a stylus.",
+    "price": 3499,
+    "currency": "INR",
+    "stock": 91,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/33/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 17198,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/33/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/33/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20262,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/33/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/33/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 13087,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/33/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/33/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24118,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/33/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/33/1.jpg"
+  },
+  {
+    "id": 34,
+    "sku": "NC-E034",
+    "name": "Electronic Label Printer",
+    "category": "Electronics",
+    "description": "White compact label printer with paper slot.",
+    "price": 2199,
+    "currency": "INR",
+    "stock": 47,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/34/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14388,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/34/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/34/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 15663,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/34/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/34/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14483,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/34/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/34/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 16065,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/34/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/34/1.jpg"
+  },
+  {
+    "id": 35,
+    "sku": "NC-E035",
+    "name": "Digital Alarm Clock",
+    "category": "Electronics",
+    "description": "Black digital alarm clock with red display digits.",
+    "price": 899,
+    "currency": "INR",
+    "stock": 53,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/35/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20190,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/35/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/35/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 21037,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/35/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/35/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18424,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/35/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/35/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 21668,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/35/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/35/1.jpg"
+  },
+  {
+    "id": 36,
+    "sku": "NC-E036",
+    "name": "Rose Gold Wireless Earbuds",
+    "category": "Electronics",
+    "description": "Rose gold compact earbuds with an oval charging case.",
+    "price": 1999,
+    "currency": "INR",
+    "stock": 106,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/36/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 23937,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/36/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/36/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22961,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/36/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/36/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18993,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/36/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/36/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19913,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/36/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/36/1.jpg"
+  },
+  {
+    "id": 37,
+    "sku": "NC-E037",
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "description": "Black compact keyboard with gray and orange accent keys.",
+    "price": 2999,
+    "currency": "INR",
+    "stock": 19,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/37/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 23277,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/37/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/37/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24030,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/37/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/37/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 13317,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/37/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/37/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 35132,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/37/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/37/1.jpg"
+  },
+  {
+    "id": 38,
+    "sku": "NC-E038",
+    "name": "Electric Toothbrush",
+    "category": "Electronics",
+    "description": "Ivory electric toothbrush with an oval brush head.",
+    "price": 1299,
+    "currency": "INR",
+    "stock": 101,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/38/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 12198,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/38/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/38/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 12271,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/38/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/38/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 11395,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/38/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/38/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 17470,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/38/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/38/1.jpg"
+  },
+  {
+    "id": 39,
+    "sku": "NC-E039",
+    "name": "Rugged Portable Hard Drive",
+    "category": "Electronics",
+    "description": "Navy portable hard drive with rubber bumper.",
+    "price": 4499,
+    "currency": "INR",
+    "stock": 103,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/39/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 21197,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/39/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/39/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24331,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/39/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/39/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18829,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/39/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/39/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24917,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/39/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/39/1.jpg"
+  },
+  {
+    "id": 40,
+    "sku": "NC-E040",
+    "name": "Foldable Laptop Stand",
+    "category": "Electronics",
+    "description": "Black foldable laptop stand with an aluminum-style structure.",
+    "price": 1499,
+    "currency": "INR",
+    "stock": 32,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/electronics/40/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18475,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/40/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/electronics/40/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22949,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/40/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/electronics/40/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14268,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/40/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/electronics/40/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 27293,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/electronics/40/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/electronics/40/1.jpg"
+  },
+  {
+    "id": 41,
+    "sku": "NC-C001",
+    "name": "Ivory Cotton T-Shirt",
+    "category": "Clothing",
+    "description": "Men's plain ivory cotton crew-neck T-shirt.",
+    "price": 499,
+    "currency": "INR",
+    "stock": 42,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/41/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 16546,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/41/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/41/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 16995,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/41/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/41/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 16759,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/41/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/41/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 28933,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/41/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/41/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 42,
+    "sku": "NC-C002",
+    "name": "Navy Crew-Neck T-Shirt",
+    "category": "Clothing",
+    "description": "Men's navy blue crew-neck T-shirt.",
+    "price": 499,
+    "currency": "INR",
+    "stock": 97,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/42/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18623,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/42/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/42/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18826,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/42/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/42/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18445,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/42/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/42/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 31817,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/42/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/42/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 43,
+    "sku": "NC-C003",
+    "name": "Sage Green Polo Shirt",
+    "category": "Clothing",
+    "description": "Men's sage green cotton polo shirt.",
+    "price": 799,
+    "currency": "INR",
+    "stock": 64,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/43/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19840,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/43/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/43/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18912,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/43/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/43/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19215,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/43/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/43/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 48809,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/43/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/43/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 44,
+    "sku": "NC-C004",
+    "name": "Charcoal Zip-Up Hoodie",
+    "category": "Clothing",
+    "description": "Men's charcoal gray zip-up hoodie.",
+    "price": 1299,
+    "currency": "INR",
+    "stock": 49,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/44/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 23779,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/44/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/44/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22299,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/44/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/44/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22766,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/44/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/44/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 48414,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/44/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/44/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 45,
+    "sku": "NC-C005",
+    "name": "Beige Knit Cardigan",
+    "category": "Clothing",
+    "description": "Women's beige ribbed knit cardigan with buttons.",
+    "price": 1399,
+    "currency": "INR",
+    "stock": 75,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/45/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 29027,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/45/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/45/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26809,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/45/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/45/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 28233,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/45/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/45/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 59291,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/45/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/45/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 46,
+    "sku": "NC-C006",
+    "name": "White Linen Shirt",
+    "category": "Clothing",
+    "description": "Women's white long-sleeve linen button-up shirt.",
+    "price": 999,
+    "currency": "INR",
+    "stock": 12,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/46/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 21469,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/46/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/46/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19264,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/46/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/46/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20429,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/46/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/46/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 36750,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/46/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/46/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 47,
+    "sku": "NC-C007",
+    "name": "Dusty Rose Puff-Sleeve Blouse",
+    "category": "Clothing",
+    "description": "Women's dusty rose blouse with puff sleeves.",
+    "price": 899,
+    "currency": "INR",
+    "stock": 22,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/47/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24779,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/47/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/47/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 23201,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/47/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/47/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 23858,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/47/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/47/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 34878,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/47/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/47/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 48,
+    "sku": "NC-C008",
+    "name": "Black Ribbed Tank Top",
+    "category": "Clothing",
+    "description": "Women's black fitted ribbed sleeveless tank top.",
+    "price": 449,
+    "currency": "INR",
+    "stock": 92,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/48/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 17348,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/48/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/48/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 17911,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/48/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/48/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 17056,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/48/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/48/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 29845,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/48/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/48/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 49,
+    "sku": "NC-C009",
+    "name": "Dark Blue Straight-Fit Jeans",
+    "category": "Clothing",
+    "description": "Men's dark blue straight-fit denim jeans.",
+    "price": 1399,
+    "currency": "INR",
+    "stock": 105,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/49/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 23948,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/49/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/49/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22757,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/49/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/49/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24363,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/49/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/49/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 56782,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/49/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/49/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 50,
+    "sku": "NC-C010",
+    "name": "Khaki Chinos",
+    "category": "Clothing",
+    "description": "Men's khaki cotton chinos.",
+    "price": 1199,
+    "currency": "INR",
+    "stock": 73,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/50/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18857,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/50/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/50/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19885,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/50/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/50/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18969,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/50/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/50/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 40019,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/50/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/50/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 51,
+    "sku": "NC-C011",
+    "name": "Light Blue High-Waist Jeans",
+    "category": "Clothing",
+    "description": "Women's light blue high-waist straight-leg jeans.",
+    "price": 1499,
+    "currency": "INR",
+    "stock": 19,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/51/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26304,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/51/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/51/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24770,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/51/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/51/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 27944,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/51/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/51/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 67927,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/51/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/51/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 52,
+    "sku": "NC-C012",
+    "name": "Black Tailored Trousers",
+    "category": "Clothing",
+    "description": "Women's black tailored trousers.",
+    "price": 1299,
+    "currency": "INR",
+    "stock": 90,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/52/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14581,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/52/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/52/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 15013,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/52/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/52/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 15082,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/52/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/52/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26107,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/52/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/52/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 53,
+    "sku": "NC-C013",
+    "name": "Navy Puffer Jacket",
+    "category": "Clothing",
+    "description": "Men's navy blue quilted puffer jacket.",
+    "price": 2499,
+    "currency": "INR",
+    "stock": 69,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/53/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 27670,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/53/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/53/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 25273,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/53/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/53/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 25701,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/53/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/53/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 29411,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/53/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/53/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 54,
+    "sku": "NC-C014",
+    "name": "Tan Bomber Jacket",
+    "category": "Clothing",
+    "description": "Men's tan cotton bomber jacket.",
+    "price": 1999,
+    "currency": "INR",
+    "stock": 10,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/54/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 28668,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/54/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/54/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26607,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/54/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/54/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 27142,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/54/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/54/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 45883,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/54/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/54/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 55,
+    "sku": "NC-C015",
+    "name": "Cream Belted Trench Coat",
+    "category": "Clothing",
+    "description": "Women's cream long trench coat with a belt.",
+    "price": 3199,
+    "currency": "INR",
+    "stock": 13,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/55/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19287,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/55/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/55/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18855,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/55/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/55/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 17891,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/55/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/55/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 37161,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/55/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/55/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 56,
+    "sku": "NC-C016",
+    "name": "Green Utility Jacket",
+    "category": "Clothing",
+    "description": "Women's dark green utility jacket.",
+    "price": 1899,
+    "currency": "INR",
+    "stock": 68,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/56/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 27234,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/56/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/56/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24445,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/56/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/56/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24292,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/56/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/56/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 38043,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/56/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/56/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 57,
+    "sku": "NC-C017",
+    "name": "Blue Floral Midi Dress",
+    "category": "Clothing",
+    "description": "Women's blue floral midi dress with small white flowers.",
+    "price": 1599,
+    "currency": "INR",
+    "stock": 37,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/57/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 36825,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/57/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/57/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 34955,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/57/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/57/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 38430,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/57/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/57/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 66116,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/57/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/57/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 58,
+    "sku": "NC-C018",
+    "name": "Rust Wrap Dress",
+    "category": "Clothing",
+    "description": "Women's solid rust wrap dress with a waist tie.",
+    "price": 1499,
+    "currency": "INR",
+    "stock": 83,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/58/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 25562,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/58/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/58/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24231,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/58/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/58/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 23653,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/58/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/58/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 43549,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/58/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/58/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 59,
+    "sku": "NC-C019",
+    "name": "Burgundy Evening Dress",
+    "category": "Clothing",
+    "description": "Women's burgundy sleeveless evening dress.",
+    "price": 1999,
+    "currency": "INR",
+    "stock": 55,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/59/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20625,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/59/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/59/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20898,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/59/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/59/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20564,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/59/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/59/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 36662,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/59/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/59/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 60,
+    "sku": "NC-C020",
+    "name": "Olive Shirt Dress",
+    "category": "Clothing",
+    "description": "Women's olive green casual shirt dress.",
+    "price": 1399,
+    "currency": "INR",
+    "stock": 92,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/60/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 21330,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/60/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/60/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19624,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/60/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/60/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19219,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/60/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/60/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 40326,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/60/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/60/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 61,
+    "sku": "NC-C021",
+    "name": "White Oxford Shirt",
+    "category": "Clothing",
+    "description": "Men's white Oxford cotton shirt.",
+    "price": 999,
+    "currency": "INR",
+    "stock": 63,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/61/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20574,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/61/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/61/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20279,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/61/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/61/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20190,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/61/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/61/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 31736,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/61/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/61/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 62,
+    "sku": "NC-C022",
+    "name": "Blue Striped Formal Shirt",
+    "category": "Clothing",
+    "description": "Men's blue-and-white striped formal shirt.",
+    "price": 1099,
+    "currency": "INR",
+    "stock": 112,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/62/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 35556,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/62/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/62/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 32367,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/62/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/62/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 35832,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/62/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/62/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 68843,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/62/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/62/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 63,
+    "sku": "NC-C023",
+    "name": "Maroon Check Flannel Shirt",
+    "category": "Clothing",
+    "description": "Men's maroon flannel check shirt.",
+    "price": 1199,
+    "currency": "INR",
+    "stock": 47,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/63/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 39853,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/63/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/63/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 35304,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/63/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/63/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 38867,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/63/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/63/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 61140,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/63/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/63/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 64,
+    "sku": "NC-C024",
+    "name": "Black Linen Shirt",
+    "category": "Clothing",
+    "description": "Men's black lightweight linen casual shirt.",
+    "price": 1099,
+    "currency": "INR",
+    "stock": 105,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/64/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 21997,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/64/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/64/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19860,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/64/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/64/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22231,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/64/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/64/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 37624,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/64/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/64/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 65,
+    "sku": "NC-C025",
+    "name": "Gray Jogger Pants",
+    "category": "Clothing",
+    "description": "Women's heather gray jogger pants.",
+    "price": 999,
+    "currency": "INR",
+    "stock": 90,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/65/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20645,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/65/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/65/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19445,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/65/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/65/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19733,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/65/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/65/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 44734,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/65/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/65/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 66,
+    "sku": "NC-C026",
+    "name": "Navy Athletic Leggings",
+    "category": "Clothing",
+    "description": "Women's navy high-waisted athletic leggings.",
+    "price": 899,
+    "currency": "INR",
+    "stock": 42,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/66/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 13987,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/66/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/66/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14201,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/66/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/66/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14125,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/66/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/66/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 27817,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/66/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/66/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 67,
+    "sku": "NC-C027",
+    "name": "Black Running Shorts",
+    "category": "Clothing",
+    "description": "Men's black running shorts.",
+    "price": 649,
+    "currency": "INR",
+    "stock": 23,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/67/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19612,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/67/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/67/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 17598,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/67/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/67/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 16728,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/67/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/67/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24363,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/67/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/67/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 68,
+    "sku": "NC-C028",
+    "name": "Olive Cargo Joggers",
+    "category": "Clothing",
+    "description": "Men's olive cargo jogger pants.",
+    "price": 1399,
+    "currency": "INR",
+    "stock": 104,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/68/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19910,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/68/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/68/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19872,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/68/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/68/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19160,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/68/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/68/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 38775,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/68/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/68/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 69,
+    "sku": "NC-C029",
+    "name": "Lilac Oversized Sweatshirt",
+    "category": "Clothing",
+    "description": "Women's lilac oversized sweatshirt.",
+    "price": 1199,
+    "currency": "INR",
+    "stock": 17,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/69/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22938,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/69/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/69/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 21751,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/69/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/69/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22961,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/69/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/69/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 39843,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/69/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/69/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 70,
+    "sku": "NC-C030",
+    "name": "Beige Cable-Knit Sweater",
+    "category": "Clothing",
+    "description": "Men's beige cable-knit sweater.",
+    "price": 1699,
+    "currency": "INR",
+    "stock": 12,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/70/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 41456,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/70/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/70/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 33130,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/70/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/70/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 41069,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/70/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/70/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 60856,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/70/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/70/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 71,
+    "sku": "NC-C031",
+    "name": "Cream Knit Sweater",
+    "category": "Clothing",
+    "description": "Women's cream crew-neck knitted sweater.",
+    "price": 1499,
+    "currency": "INR",
+    "stock": 85,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/71/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26463,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/71/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/71/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24148,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/71/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/71/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26656,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/71/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/71/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 46514,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/71/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/71/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 72,
+    "sku": "NC-C032",
+    "name": "Forest Green Quarter-Zip Sweatshirt",
+    "category": "Clothing",
+    "description": "Men's forest green quarter-zip sweatshirt.",
+    "price": 1399,
+    "currency": "INR",
+    "stock": 103,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/72/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 21532,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/72/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/72/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22168,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/72/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/72/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 21153,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/72/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/72/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 35394,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/72/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/72/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 73,
+    "sku": "NC-C033",
+    "name": "Sky Blue Pleated Midi Skirt",
+    "category": "Clothing",
+    "description": "Women's sky blue pleated midi skirt.",
+    "price": 1099,
+    "currency": "INR",
+    "stock": 48,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/73/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 23668,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/73/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/73/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 23985,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/73/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/73/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24163,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/73/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/73/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 40587,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/73/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/73/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 74,
+    "sku": "NC-C034",
+    "name": "Beige Linen Shorts",
+    "category": "Clothing",
+    "description": "Women's beige linen shorts.",
+    "price": 799,
+    "currency": "INR",
+    "stock": 21,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/74/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 28829,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/74/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/74/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26737,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/74/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/74/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 28949,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/74/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/74/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 63105,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/74/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/74/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 75,
+    "sku": "NC-C035",
+    "name": "Navy Chino Shorts",
+    "category": "Clothing",
+    "description": "Men's navy tailored chino shorts.",
+    "price": 899,
+    "currency": "INR",
+    "stock": 77,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/75/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22738,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/75/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/75/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22425,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/75/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/75/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22491,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/75/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/75/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 48379,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/75/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/75/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 76,
+    "sku": "NC-C036",
+    "name": "Black Denim Mini Skirt",
+    "category": "Clothing",
+    "description": "Women's black denim mini skirt.",
+    "price": 999,
+    "currency": "INR",
+    "stock": 107,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/76/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26132,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/76/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/76/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24389,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/76/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/76/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26647,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/76/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/76/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 48895,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/76/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/76/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 77,
+    "sku": "NC-C037",
+    "name": "Dark Indigo Denim Jacket",
+    "category": "Clothing",
+    "description": "Men's dark indigo denim jacket.",
+    "price": 1999,
+    "currency": "INR",
+    "stock": 83,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/77/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 36549,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/77/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/77/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 33244,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/77/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/77/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 34963,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/77/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/77/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 62501,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/77/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/77/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 78,
+    "sku": "NC-C038",
+    "name": "Dusty Pink Varsity Jacket",
+    "category": "Clothing",
+    "description": "Women's dusty pink varsity-style bomber jacket.",
+    "price": 1899,
+    "currency": "INR",
+    "stock": 25,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/78/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 28019,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/78/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/78/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26642,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/78/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/78/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24991,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/78/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/78/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 39996,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/78/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/78/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 79,
+    "sku": "NC-C039",
+    "name": "Slate Gray Fleece Vest",
+    "category": "Clothing",
+    "description": "Men's slate gray sleeveless fleece vest.",
+    "price": 1199,
+    "currency": "INR",
+    "stock": 83,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/79/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26227,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/79/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/79/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 25555,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/79/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/79/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 25906,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/79/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/79/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 46402,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/79/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/79/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 80,
+    "sku": "NC-C040",
+    "name": "Teal Hooded Rain Jacket",
+    "category": "Clothing",
+    "description": "Women's teal waterproof-style hooded rain jacket.",
+    "price": 1899,
+    "currency": "INR",
+    "stock": 87,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/clothing/80/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 31439,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/80/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/clothing/80/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 29553,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/80/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/clothing/80/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 29177,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/80/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/clothing/80/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 40120,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/clothing/80/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/clothing/80/1.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": 81,
+    "sku": "NC-B001",
+    "name": "Atlas of Quiet Places",
+    "category": "Books",
+    "description": "An original fictional travel guide with a navy and gold cover.",
+    "price": 599,
+    "currency": "INR",
+    "stock": 26,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/81/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 37728,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/81/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/81/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 37604,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/81/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/81/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 29136,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/81/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/81/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 41143,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/81/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/81/1.jpg"
+  },
+  {
+    "id": 82,
+    "sku": "NC-B002",
+    "name": "The Glass Orchard",
+    "category": "Books",
+    "description": "An original fictional contemporary novel with botanical orchard cover art.",
+    "price": 399,
+    "currency": "INR",
+    "stock": 97,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/82/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 37814,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/82/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/82/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 34318,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/82/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/82/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 29532,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/82/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/82/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 36541,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/82/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/82/1.jpg"
+  },
+  {
+    "id": 83,
+    "sku": "NC-B003",
+    "name": "Code in Motion",
+    "category": "Books",
+    "description": "An original fictional programming guide with a blue and orange cover.",
+    "price": 699,
+    "currency": "INR",
+    "stock": 66,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/83/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 40675,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/83/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/83/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 39959,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/83/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/83/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 27947,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/83/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/83/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 42801,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/83/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/83/1.jpg"
+  },
+  {
+    "id": 84,
+    "sku": "NC-B004",
+    "name": "A Little Better Daily",
+    "category": "Books",
+    "description": "An original fictional guide to building better habits with a yellow cover.",
+    "price": 349,
+    "currency": "INR",
+    "stock": 60,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/84/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 30304,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/84/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/84/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 29581,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/84/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/84/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22812,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/84/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/84/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 33872,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/84/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/84/1.jpg"
+  },
+  {
+    "id": 85,
+    "sku": "NC-B005",
+    "name": "The Last Lighthouse",
+    "category": "Books",
+    "description": "An original fictional mystery novel with coastal lighthouse cover art.",
+    "price": 429,
+    "currency": "INR",
+    "stock": 70,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/85/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 37485,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/85/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/85/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 35987,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/85/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/85/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26864,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/85/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/85/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 35391,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/85/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/85/1.jpg"
+  },
+  {
+    "id": 86,
+    "sku": "NC-B006",
+    "name": "Wild Roots",
+    "category": "Books",
+    "description": "An original fictional gardening manual with botanical cover illustrations.",
+    "price": 499,
+    "currency": "INR",
+    "stock": 111,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/86/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 48413,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/86/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/86/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 43719,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/86/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/86/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 31203,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/86/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/86/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 42961,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/86/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/86/1.jpg"
+  },
+  {
+    "id": 87,
+    "sku": "NC-B007",
+    "name": "Design for Everyone",
+    "category": "Books",
+    "description": "An original fictional graphic design guide with a bold red and white cover.",
+    "price": 649,
+    "currency": "INR",
+    "stock": 81,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/87/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 31886,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/87/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/87/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 34558,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/87/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/87/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 25874,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/87/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/87/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 35341,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/87/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/87/1.jpg"
+  },
+  {
+    "id": 88,
+    "sku": "NC-B008",
+    "name": "After the Monsoon",
+    "category": "Books",
+    "description": "An original fictional literary novel with a warm rain-inspired cover.",
+    "price": 449,
+    "currency": "INR",
+    "stock": 40,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/88/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 50576,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/88/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/88/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 45468,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/88/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/88/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 36358,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/88/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/88/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 45326,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/88/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/88/1.jpg"
+  },
+  {
+    "id": 89,
+    "sku": "NC-B009",
+    "name": "The Midnight Library Club",
+    "category": "Books",
+    "description": "An original fictional cozy mystery with a teal starry cover.",
+    "price": 399,
+    "currency": "INR",
+    "stock": 59,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/89/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 45518,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/89/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/89/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 45745,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/89/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/89/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 30877,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/89/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/89/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 45504,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/89/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/89/1.jpg"
+  },
+  {
+    "id": 90,
+    "sku": "NC-B010",
+    "name": "Building Small Systems",
+    "category": "Books",
+    "description": "An original fictional technical guide with minimalist geometric cover art.",
+    "price": 749,
+    "currency": "INR",
+    "stock": 109,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/90/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26363,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/90/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/90/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 27812,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/90/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/90/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19373,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/90/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/90/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 30038,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/90/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/90/1.jpg"
+  },
+  {
+    "id": 91,
+    "sku": "NC-B011",
+    "name": "The River Between Us",
+    "category": "Books",
+    "description": "An original fictional romance novel with a river-themed cover.",
+    "price": 399,
+    "currency": "INR",
+    "stock": 59,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/91/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 41969,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/91/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/91/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 40473,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/91/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/91/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 35942,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/91/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/91/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 41235,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/91/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/91/1.jpg"
+  },
+  {
+    "id": 92,
+    "sku": "NC-B012",
+    "name": "Notes from the Hills",
+    "category": "Books",
+    "description": "An original fictional nature memoir with mountain-inspired cover artwork.",
+    "price": 499,
+    "currency": "INR",
+    "stock": 61,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/92/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 50174,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/92/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/92/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 46405,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/92/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/92/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 37718,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/92/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/92/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 46622,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/92/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/92/1.jpg"
+  },
+  {
+    "id": 93,
+    "sku": "NC-B013",
+    "name": "A Guide to the Night Sky",
+    "category": "Books",
+    "description": "An original fictional astronomy guide with midnight-blue constellation artwork.",
+    "price": 599,
+    "currency": "INR",
+    "stock": 31,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/93/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 33772,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/93/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/93/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 33251,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/93/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/93/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 28820,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/93/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/93/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 31190,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/93/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/93/1.jpg"
+  },
+  {
+    "id": 94,
+    "sku": "NC-B014",
+    "name": "The Seed and the Sky",
+    "category": "Books",
+    "description": "An original fictional illustrated children's book with a pastel cover.",
+    "price": 349,
+    "currency": "INR",
+    "stock": 46,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/94/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 39320,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/94/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/94/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 35558,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/94/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/94/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 29816,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/94/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/94/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 35588,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/94/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/94/1.jpg"
+  },
+  {
+    "id": 95,
+    "sku": "NC-B015",
+    "name": "The Spice Table",
+    "category": "Books",
+    "description": "An original fictional cookbook with warm spice-inspired illustrations.",
+    "price": 699,
+    "currency": "INR",
+    "stock": 42,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/95/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 45799,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/95/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/95/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 41421,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/95/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/95/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 37821,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/95/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/95/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 42669,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/95/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/95/1.jpg"
+  },
+  {
+    "id": 96,
+    "sku": "NC-B016",
+    "name": "Focus Without Noise",
+    "category": "Books",
+    "description": "An original fictional productivity guide with minimalist lavender cover art.",
+    "price": 399,
+    "currency": "INR",
+    "stock": 88,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/96/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 23281,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/96/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/96/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 23831,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/96/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/96/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 17278,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/96/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/96/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24791,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/96/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/96/1.jpg"
+  },
+  {
+    "id": 97,
+    "sku": "NC-B017",
+    "name": "An Ocean of Letters",
+    "category": "Books",
+    "description": "An original fictional contemporary novel with turquoise ocean artwork.",
+    "price": 429,
+    "currency": "INR",
+    "stock": 111,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/97/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 43600,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/97/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/97/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 43531,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/97/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/97/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 35720,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/97/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/97/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 41161,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/97/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/97/1.jpg"
+  },
+  {
+    "id": 98,
+    "sku": "NC-B018",
+    "name": "Learning the Web",
+    "category": "Books",
+    "description": "An original fictional introductory web development guide with black and lime cover art.",
+    "price": 699,
+    "currency": "INR",
+    "stock": 71,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/98/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 38530,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/98/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/98/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 37675,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/98/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/98/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 34473,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/98/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/98/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 39912,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/98/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/98/1.jpg"
+  },
+  {
+    "id": 99,
+    "sku": "NC-B019",
+    "name": "The Paper City",
+    "category": "Books",
+    "description": "An original fictional illustrated architecture book with coral and cream cover.",
+    "price": 649,
+    "currency": "INR",
+    "stock": 92,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/99/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 47454,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/99/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/99/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 44921,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/99/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/99/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 40716,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/99/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/99/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 47709,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/99/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/99/1.jpg"
+  },
+  {
+    "id": 100,
+    "sku": "NC-B020",
+    "name": "Morning Pages",
+    "category": "Books",
+    "description": "An original fictional guided journal with a pastel blue cover.",
+    "price": 299,
+    "currency": "INR",
+    "stock": 31,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/books/100/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 31478,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/100/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/books/100/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 30697,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/100/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/books/100/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 31878,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/100/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/books/100/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 30973,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/books/100/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/books/100/1.jpg"
+  },
+  {
+    "id": 101,
+    "sku": "NC-E041",
+    "name": "Pearl White Smartphone",
+    "category": "Mobiles",
+    "description": "Pearl white smartphone with flat silver rails and vertically arranged dual rear lenses.",
+    "price": 17999,
+    "currency": "INR",
+    "stock": 68,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/mobiles/101/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18047,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/101/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/mobiles/101/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 17616,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/101/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/mobiles/101/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 16452,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/101/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/mobiles/101/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22537,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/101/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/mobiles/101/1.jpg"
+  },
+  {
+    "id": 102,
+    "sku": "NC-E042",
+    "name": "Midnight Blue Smartphone",
+    "category": "Mobiles",
+    "description": "Midnight blue smartphone with brushed metallic back and a rectangular dual-lens camera module.",
+    "price": 15999,
+    "currency": "INR",
+    "stock": 75,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/mobiles/102/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20005,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/102/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/mobiles/102/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19767,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/102/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/mobiles/102/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19631,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/102/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/mobiles/102/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 29177,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/102/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/mobiles/102/1.jpg"
+  },
+  {
+    "id": 103,
+    "sku": "NC-E043",
+    "name": "Rose Pink Smartphone",
+    "category": "Mobiles",
+    "description": "Rose pink smartphone with rounded pink rails and dual diagonal rear camera lenses.",
+    "price": 19999,
+    "currency": "INR",
+    "stock": 42,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/mobiles/103/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19040,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/103/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/mobiles/103/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18924,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/103/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/mobiles/103/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 15312,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/103/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/mobiles/103/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26196,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/103/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/mobiles/103/1.jpg"
+  },
+  {
+    "id": 104,
+    "sku": "NC-E044",
+    "name": "Forest Green Smartphone",
+    "category": "Mobiles",
+    "description": "Forest green smartphone with a wide horizontal camera bar and curved rails.",
+    "price": 24999,
+    "currency": "INR",
+    "stock": 32,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/mobiles/104/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18954,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/104/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/mobiles/104/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18212,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/104/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/mobiles/104/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14570,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/104/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/mobiles/104/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20705,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/104/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/mobiles/104/1.jpg"
+  },
+  {
+    "id": 105,
+    "sku": "NC-E045",
+    "name": "Lavender Smartphone",
+    "category": "Mobiles",
+    "description": "Matte lavender smartphone with three individual vertically aligned rear lenses.",
+    "price": 21999,
+    "currency": "INR",
+    "stock": 56,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/mobiles/105/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18120,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/105/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/mobiles/105/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18536,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/105/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/mobiles/105/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14842,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/105/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/mobiles/105/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 25337,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/105/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/mobiles/105/1.jpg"
+  },
+  {
+    "id": 106,
+    "sku": "NC-E046",
+    "name": "Sky Blue Smartphone",
+    "category": "Mobiles",
+    "description": "Sky blue budget smartphone with a textured back and rectangular dual-lens camera module.",
+    "price": 10999,
+    "currency": "INR",
+    "stock": 95,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/mobiles/106/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 21029,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/106/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/mobiles/106/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20974,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/106/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/mobiles/106/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22311,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/106/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/mobiles/106/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 32585,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/106/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/mobiles/106/1.jpg"
+  },
+  {
+    "id": 107,
+    "sku": "NC-E047",
+    "name": "Slate Gray Premium Smartphone",
+    "category": "Mobiles",
+    "description": "Slate gray smartphone with a brushed metallic finish and a circular rear camera housing.",
+    "price": 32999,
+    "currency": "INR",
+    "stock": 29,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/mobiles/107/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18272,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/107/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/mobiles/107/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18921,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/107/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/mobiles/107/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18160,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/107/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/mobiles/107/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 27536,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/107/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/mobiles/107/1.jpg"
+  },
+  {
+    "id": 108,
+    "sku": "NC-E048",
+    "name": "Champagne Gold Smartphone",
+    "category": "Mobiles",
+    "description": "Champagne gold smartphone with a triangular triple-lens camera arrangement.",
+    "price": 27999,
+    "currency": "INR",
+    "stock": 44,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/mobiles/108/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19994,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/108/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/mobiles/108/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20079,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/108/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/mobiles/108/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 17016,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/108/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/mobiles/108/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 30743,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/108/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/mobiles/108/1.jpg"
+  },
+  {
+    "id": 109,
+    "sku": "NC-E049",
+    "name": "Coral Orange Rugged Smartphone",
+    "category": "Mobiles",
+    "description": "Coral orange rugged-style smartphone with dark protective bumpers.",
+    "price": 16999,
+    "currency": "INR",
+    "stock": 35,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/mobiles/109/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 28493,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/109/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/mobiles/109/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26952,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/109/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/mobiles/109/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 26280,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/109/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/mobiles/109/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 40682,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/109/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/mobiles/109/1.jpg"
+  },
+  {
+    "id": 110,
+    "sku": "NC-E050",
+    "name": "Silver Foldable Smartphone",
+    "category": "Mobiles",
+    "description": "Silver book-style folding smartphone with an expandable inner screen.",
+    "price": 63999,
+    "currency": "INR",
+    "stock": 18,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/mobiles/110/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20993,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/110/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/mobiles/110/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20064,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/110/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/mobiles/110/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 16339,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/110/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/mobiles/110/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 27641,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/110/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/mobiles/110/1.jpg"
+  },
+  {
+    "id": 111,
+    "sku": "NC-E051",
+    "name": "Black Flip Smartphone",
+    "category": "Mobiles",
+    "description": "Black clamshell-style flip smartphone with an exterior cover display and teal hinge accent.",
+    "price": 44999,
+    "currency": "INR",
+    "stock": 22,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/mobiles/111/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 20032,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/111/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/mobiles/111/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 21829,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/111/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/mobiles/111/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 19415,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/111/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/mobiles/111/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 24969,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/111/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/mobiles/111/1.jpg"
+  },
+  {
+    "id": 112,
+    "sku": "NC-E052",
+    "name": "Mint Green Smartphone",
+    "category": "Mobiles",
+    "description": "Mint green budget smartphone with silver rails and color-matched rear camera module.",
+    "price": 12999,
+    "currency": "INR",
+    "stock": 72,
+    "images": [
+      {
+        "original_filename": "1.jpg",
+        "object_key": "products/mobiles/112/1.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18898,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/112/1.jpg",
+        "is_primary": true
+      },
+      {
+        "original_filename": "2.jpg",
+        "object_key": "products/mobiles/112/2.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 18806,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/112/2.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "3.jpg",
+        "object_key": "products/mobiles/112/3.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 14639,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/112/3.jpg",
+        "is_primary": false
+      },
+      {
+        "original_filename": "4.jpg",
+        "object_key": "products/mobiles/112/4.jpg",
+        "content_type": "image/jpeg",
+        "file_size": 22654,
+        "image_url": "https://dovipp137oare.cloudfront.net/products/mobiles/112/4.jpg",
+        "is_primary": false
+      }
+    ],
+    "thumbnail": "https://dovipp137oare.cloudfront.net/products/mobiles/112/1.jpg"
+  }
+]
