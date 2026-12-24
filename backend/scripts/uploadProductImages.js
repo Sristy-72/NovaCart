@@ -54,7 +54,7 @@ const uploadImage = async (imagePath, product, index) => {
     Key: objectKey,
     Body: fileBuffer,
     ContentType: contentType,
-    CacheControl: "public, max-age=31536000",
+    CacheControl: "public, max-age=31536000, immutable",
   });
 
   await s3Client.send(command);
