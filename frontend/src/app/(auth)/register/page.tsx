@@ -51,7 +51,7 @@ export default function RegisterPage() {
       </form>
       <p className="text-center text-sm">
         Already registered?{" "}
-        <Link href="/login" className="underline underline-offset-4">
+        <Link href="/login" className="text-blue-400">
           Login
         </Link>
       </p>

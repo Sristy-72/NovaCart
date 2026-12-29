@@ -82,9 +82,12 @@ export default function LoginPage() {
       </form>
       <p className="text-center text-sm">
         Not registered?{" "}
-        <Link href="/register" className="underline underline-offset-4">
+        <Link href="/register" className=" text-blue-400">
           Register
         </Link>
+      </p>
+      <p className="text-center text-sm text-blue-400">
+        <Link href="/forgotPassword">Forgot password?</Link>
       </p>
     </div>
   );
