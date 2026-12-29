@@ -21,15 +21,21 @@ const Header = () => {
           </Link>
         </div>
 
-        <Suspense fallback={<div className="h-10 w-full lg:max-w-lg" />}><SearchBar /></Suspense>
+        <Suspense fallback={<div className="h-10 w-full lg:max-w-lg" />}>
+          <SearchBar />
+        </Suspense>
         <div className="sm:space-x-2 flex-center">
           <ThemeToggle />
-          <Link aria-label="Cart" href="/cart" className={buttonVariants({ variant: "ghost" })}>
+          <Link
+            aria-label="Cart"
+            href="/cart"
+            className={buttonVariants({ variant: "ghost" })}
+          >
             <ShoppingCart /> <span className="hidden sm:inline">Cart</span>
           </Link>
 
           <Link
-            href="/sign-in"
+            href="/login"
             className={buttonVariants({
               className: "!bg-black !text-white hover:!bg-neutral-800",
             })}

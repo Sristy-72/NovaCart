@@ -1,12 +1,8 @@
 import type { Metadata } from "next";
 import { Inter, Geist } from "next/font/google";
-import "./globals.css";
+import "../globals.css";
 import { cn } from "@/lib/utils";
-import { SERVER_URL } from "@/lib/constants";
 import { ThemeProvider } from "@/components/themeProvider";
-import Header from "@/components/shared/header";
-import Footer from "@/components/footer";
-
 const geist = Geist({ subsets: ["latin"], variable: "--font-sans" });
 
 const inter = Inter({
@@ -19,8 +15,7 @@ export const metadata: Metadata = {
     template: `%s | Novacart`,
     default: "Novacart",
   },
-  description: "Modern Ecommerce website built using Next.js",
-  metadataBase: new URL(SERVER_URL),
+  description: "Sign in or create your NovaCart account.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -38,9 +33,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           enableSystem
           disableTransitionOnChange
         >
-          <Header />
-          <main className="wrapper flex flex-1 flex-col">{children}</main>
-          <Footer />
+          <main className="flex min-h-dvh items-center justify-center px-4 py-8">
+            {children}
+          </main>
         </ThemeProvider>
       </body>
     </html>
