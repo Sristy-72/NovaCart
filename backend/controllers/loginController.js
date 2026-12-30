@@ -2,7 +2,7 @@ import pool from "../config/db.js";
 import bcrypt from "bcrypt";
 import generateToken from "../config/generateToken.js";
 export const loginController = async (req, res) => {
-  const { email, password } = req.body;
+  const { email, password, role } = req.body ?? {};
 
   try {
     const result = await pool.query(
@@ -24,6 +24,11 @@ export const loginController = async (req, res) => {
 
     //  Compare entered password with stored hash
     const isMatch = await bcrypt.compare(password, user.hashedpass);
+    if (role !== user.role) {
+      return res.status(401).json({
+        message: "Invalid email, password or role",
+      });
+    }
 
     if (!isMatch) {
       return res.status(401).json({
